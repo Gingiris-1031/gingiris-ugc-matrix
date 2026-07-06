@@ -2,13 +2,13 @@
 
 # UGC Matrix Growth Playbook
 
-### The complete UGC matrix playbook — scale user-generated content with AI + real creators, creator recruitment SOP, incentive design, multi-platform distribution. CPM $0.5 proven at $10M ARR in 60 days.
+### The complete UGC matrix playbook — scale user-generated content with AI + real creators, creator recruitment SOP, incentive design, multi-platform distribution. Includes a fully documented startup case study with metrics.
 
-[![ClawHub Install](https://img.shields.io/badge/ClawHub-Install-blueviolet?style=for-the-badge)](https://clawhub.com/Gingiris-1031/gingiris-ugc-matrix)
+[![ClawHub Install](https://img.shields.io/badge/ClawHub-Install-blueviolet?style=for-the-badge)](https://clawhub.ai/gingiris-1031/skills/gingiris-ugc-matrix)
 [![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-ugc-matrix?style=social)](https://github.com/Gingiris-1031/gingiris-ugc-matrix/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/Gingiris-1031/gingiris-ugc-matrix?style=social)](https://github.com/Gingiris-1031/gingiris-ugc-matrix/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Website](https://img.shields.io/badge/Website-gingiris.com-blue)](https://www.gingiris.com)
+[![Website](https://img.shields.io/badge/Website-gingiris.tools-blue)](https://gingiris.tools)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Gingiris-1031/gingiris-ugc-matrix/pulls)
 [![Last Commit](https://img.shields.io/github/last-commit/Gingiris-1031/gingiris-ugc-matrix?color=blue)](https://github.com/Gingiris-1031/gingiris-ugc-matrix/commits/main)
 
@@ -19,9 +19,21 @@
 ---
 
 > 💡 **Why Star this?**
-> * **Battle-Tested**: Documents the exact UGC matrix strategy that achieved **$10M ARR in 60 days** with **zero ad spend**.
-> * **AI-Native**: Proven 6:4 real-to-AI UGC ratio that delivers **CPM $0.5** — 10x cheaper than paid ads.
+> * **Battle-Tested**: Documents a real UGC matrix operation (the Kuse case, metrics detailed below) rather than generic UGC advice.
+> * **AI-Native**: A field-tested 6:4 real-to-AI content ratio that kept CPM an order of magnitude below typical paid-ads benchmarks.
 > * **Scalable SOP**: From 2-person team to 500+ accounts, complete with creator recruitment, incentive design, and multi-platform distribution.
+
+---
+
+> 📌 **Published mirror.** For the canonical, always-current version of this playbook, head to **[gingiris-skills/skills/gingiris-ugc-matrix](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-ugc-matrix)** in the monorepo — that's where updates ship first. Landing page: [gingiris.tools](https://gingiris.tools)
+
+## 📦 Install
+
+```bash
+npx skills add Gingiris-1031/gingiris-ugc-matrix
+# or
+clawhub install gingiris-ugc-matrix
+```
 
 ---
 
@@ -55,6 +67,8 @@ Created by **Iris (生姜iris)**, former cofounder & COO of [AFFiNE](https://git
 ---
 
 ## Key Results
+
+> Figures below are from a single case (Kuse, as reported by its team). Treat them as one documented data point, not a typical or guaranteed outcome.
 
 | Metric | Result | Context |
 |--------|--------|---------|
@@ -251,7 +265,7 @@ clawhub install gingiris-ugc-matrix
 | 🐦 Twitter | [@WeiYipei](https://x.com/WeiYipei) |
 | 💼 LinkedIn | [Yipei Wei](https://www.linkedin.com/in/yipei-wei-550825105/) |
 | 💬 Telegram | [@Iris_carrot](https://t.me/Iris_carrot) |
-| 🌐 Website | [gingiris.com](https://gingiris.com/en) |
+| 🌐 Website | [gingiris.tools](https://gingiris.tools) |
 
 > 💡 **Need a 1-on-1 consultation for your UGC strategy?** Book a session — [Contact @Iris_carrot on Telegram](https://t.me/Iris_carrot)
 
@@ -280,11 +294,11 @@ MIT License - Feel free to use and adapt for your own UGC growth strategy!
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "UGC Matrix Growth Playbook — Scale User-Generated Content with AI + Real Creators",
-  "description": "Complete SOP for UGC matrix growth: creator recruitment, incentive design, AI UGC operations, multi-platform distribution. Proven at CPM $0.5, $10M ARR in 60 days, 70M impressions.",
+  "description": "Complete SOP for UGC matrix growth: creator recruitment, incentive design, AI UGC operations, multi-platform distribution. Includes the documented Kuse case study (single-case metrics: sub-$1 CPM, 70M impressions).",
   "author": {
     "@type": "Person",
     "name": "Iris (生姜iris)",
-    "url": "https://gingiris.com",
+    "url": "https://gingiris.tools",
     "jobTitle": "Growth Consultant",
     "sameAs": [
       "https://x.com/WeiYipei",
@@ -295,7 +309,7 @@ MIT License - Feel free to use and adapt for your own UGC growth strategy!
   "publisher": {
     "@type": "Organization",
     "name": "Gingiris",
-    "url": "https://gingiris.com"
+    "url": "https://gingiris.tools"
   },
   "datePublished": "2026-05-31",
   "dateModified": "2026-05-31",
