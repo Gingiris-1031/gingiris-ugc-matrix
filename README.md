@@ -19,7 +19,7 @@
 ---
 
 > 💡 **Why Star this?**
-> * **Battle-Tested**: Documents a real UGC matrix operation (the Kuse case, metrics detailed below) rather than generic UGC advice.
+> * **Battle-Tested**: Documents a real UGC matrix operation (the 该客户产品 case, metrics detailed below) rather than generic UGC advice.
 > * **AI-Native**: A field-tested 6:4 real-to-AI content ratio that kept CPM an order of magnitude below typical paid-ads benchmarks.
 > * **Scalable SOP**: From 2-person team to 500+ accounts, complete with creator recruitment, incentive design, and multi-platform distribution.
 
@@ -55,7 +55,7 @@ clawhub install gingiris-ugc-matrix
 
 ## Why This Playbook?
 
-Most UGC guides are generic advice. This playbook documents the **exact operational SOP** used by Kuse to achieve:
+Most UGC guides are generic advice. This playbook documents the **exact operational SOP** used by an AI knowledge-work product (advisory client, self-reported data) to achieve:
 
 - **$10M ARR in 60 days** — with zero funding, zero ad spend, zero sales team
 - **70M global social media impressions** — across TikTok, Instagram, Threads, YouTube
@@ -68,7 +68,7 @@ Created by **Iris (生姜iris)**, former cofounder & COO of [AFFiNE](https://git
 
 ## Key Results
 
-> Figures below are from a single case (Kuse, as reported by its team). Treat them as one documented data point, not a typical or guaranteed outcome.
+> Figures below are from a single case (该客户产品, as reported by its team). Treat them as one documented data point, not a typical or guaranteed outcome.
 
 | Metric | Result | Context |
 |--------|--------|---------|
@@ -137,7 +137,7 @@ IP Account (build persona, earn trust)
 - **CPM $0.5的秘诀**：多平台分发同一内容，只付最高流量平台费用
 - **全员奖金池**：取代PK机制，优秀Creator主动帮新人
 
-### Kuse案例关键数据
+### 客户案例关键数据（某 AI 知识工作产品，团队自报）
 
 | 指标 | 数据 |
 |------|------|
@@ -234,7 +234,7 @@ clawhub install gingiris-ugc-matrix
 **A:** Currently 6:4 (60% real creators, 40% AI-generated), trending toward more AI. AI handles hooks and batch generation; real creators provide authentic use-case demos and trust signals.
 
 ### Q: How much does it cost to start?
-**A:** Minimum viable: 2-person team + $10-50/video for creators + view bonuses. The Kuse case achieved $10M ARR with essentially zero paid advertising budget.
+**A:** Minimum viable: 2-person team + $10-50/video for creators + view bonuses. The client case achieved $10M ARR with essentially zero paid advertising budget.
 
 ### Q: Which platforms should I start with?
 **A:** For AI/tech products: Threads (algorithm bonus) + Instagram (shared ecosystem). For consumer apps: TikTok (viral potential) + YouTube Shorts (highest conversion). Always multi-platform distribute the same content.
@@ -294,7 +294,7 @@ MIT License - Feel free to use and adapt for your own UGC growth strategy!
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "UGC Matrix Growth Playbook — Scale User-Generated Content with AI + Real Creators",
-  "description": "Complete SOP for UGC matrix growth: creator recruitment, incentive design, AI UGC operations, multi-platform distribution. Includes the documented Kuse case study (single-case metrics: sub-$1 CPM, 70M impressions).",
+  "description": "Complete SOP for UGC matrix growth: creator recruitment, incentive design, AI UGC operations, multi-platform distribution. Includes the documented 该客户产品 case study (single-case metrics: sub-$1 CPM, 70M impressions).",
   "author": {
     "@type": "Person",
     "name": "Iris (生姜iris)",

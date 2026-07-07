@@ -10,7 +10,7 @@ description: |
   • Multi-platform distribution engine (TikTok/Instagram/YouTube/Threads)
   • Scaling playbook: from 5 creators to 50+ without quality collapse
 
-  Built from: Kuse case study — 60 days from launch to $10M ARR via UGC matrix. 70M impressions at CPM $0.5.
+  Built from: 该客户产品 case study — 60 days from launch to $10M ARR via UGC matrix. 70M impressions at CPM $0.5.
 
   Triggers: "UGC" | "UGC matrix" | "user generated content" | "creator program" | "creator economy" | "AI UGC" | "matrix accounts" | "矩阵号" | "UGC运营" | "创作者招募" | "UGC Program" | "content matrix" | "TikTok UGC" | "Instagram UGC"
 ---
@@ -46,7 +46,7 @@ IP号（立人设、建信任）
                 → 更多人加入 → 飞轮加速
 ```
 
-### 关键数据（Kuse案例验证）
+### 关键数据（客户案例验证，某 AI 知识工作产品·团队自报）
 
 | 指标 | 数据 |
 |------|------|
@@ -113,7 +113,7 @@ IP号（立人设、建信任）
 - 平台冷启动路径（Reddit/YouTube/小红书）
 - 社区体系建设（品牌挚友计划）
 - 内容制作方法论（拆竞品+AI批量生产）
-- Kuse案例完整复盘
+- 客户案例完整复盘（已脱敏）
 
 ---
 
