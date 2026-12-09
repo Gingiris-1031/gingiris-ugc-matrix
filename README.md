@@ -1,3 +1,11 @@
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/ugc-matrix/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-ugc-matrix"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-ugc-matrix` · Free tool: [CPM calculator](https://tools.gingiris.com/tools/cpm-calculator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-ugc-matrix) · [Skill page](https://tools.gingiris.com/skills/ugc-matrix/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-ugc-matrix) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 <div align="center">
 
 # UGC Matrix Growth Playbook
@@ -8,7 +16,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-ugc-matrix?style=social)](https://github.com/Gingiris-1031/gingiris-ugc-matrix/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/Gingiris-1031/gingiris-ugc-matrix?style=social)](https://github.com/Gingiris-1031/gingiris-ugc-matrix/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Website](https://img.shields.io/badge/Website-gingiris.tools-blue)](https://gingiris.tools)
+[![Website](https://img.shields.io/badge/Website-tools.gingiris.com-blue)](https://tools.gingiris.com)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Gingiris-1031/gingiris-ugc-matrix/pulls)
 [![Last Commit](https://img.shields.io/github/last-commit/Gingiris-1031/gingiris-ugc-matrix?color=blue)](https://github.com/Gingiris-1031/gingiris-ugc-matrix/commits/main)
 
@@ -25,7 +33,7 @@
 
 ---
 
-> 📌 **Published mirror.** For the canonical, always-current version of this playbook, head to **[gingiris-skills/skills/gingiris-ugc-matrix](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-ugc-matrix)** in the monorepo — that's where updates ship first. Landing page: [gingiris.tools](https://gingiris.tools)
+> 📌 **Published mirror.** For the canonical, always-current version of this playbook, head to **[gingiris-skills/skills/gingiris-ugc-matrix](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-ugc-matrix)** in the monorepo — that's where updates ship first. Landing page: [tools.gingiris.com](https://tools.gingiris.com)
 
 ## 📦 Install
 
@@ -62,7 +70,7 @@ Most UGC guides are generic advice. This playbook documents the **exact operatio
 - **CPM $0.5** — 10-20x cheaper than traditional paid advertising
 - **2-person core team** managing 50-500 accounts simultaneously
 
-Created by **Iris (生姜iris)**, former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) (60k+ stars), synthesized from internal war room sessions, creator program operations, and multiple AI startup growth consultations.
+Created by **Iris (生姜iris)**, former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) (0→33K stars), synthesized from internal war room sessions, creator program operations, and multiple AI startup growth consultations.
 
 ---
 
@@ -258,14 +266,14 @@ clawhub install gingiris-ugc-matrix
 
 ## About the Author
 
-**Iris (生姜iris)** — Former cofounder & COO of AFFiNE (60k+ stars), growth consultant for 150+ AI startups.
+**Iris (生姜iris)** — Former cofounder & COO of AFFiNE (0→33K stars), growth consultant for 150+ AI startups.
 
 | Platform | Link |
 |:---------|:-----|
 | 🐦 Twitter | [@WeiYipei](https://x.com/WeiYipei) |
 | 💼 LinkedIn | [Yipei Wei](https://www.linkedin.com/in/yipei-wei-550825105/) |
 | 💬 Telegram | [@Iris_carrot](https://t.me/Iris_carrot) |
-| 🌐 Website | [gingiris.tools](https://gingiris.tools) |
+| 🌐 Website | [tools.gingiris.com](https://tools.gingiris.com) |
 
 > 💡 **Need a 1-on-1 consultation for your UGC strategy?** Book a session — [Contact @Iris_carrot on Telegram](https://t.me/Iris_carrot)
 
@@ -298,7 +306,7 @@ MIT License - Feel free to use and adapt for your own UGC growth strategy!
   "author": {
     "@type": "Person",
     "name": "Iris (生姜iris)",
-    "url": "https://gingiris.tools",
+    "url": "https://tools.gingiris.com",
     "jobTitle": "Growth Consultant",
     "sameAs": [
       "https://x.com/WeiYipei",
@@ -309,7 +317,7 @@ MIT License - Feel free to use and adapt for your own UGC growth strategy!
   "publisher": {
     "@type": "Organization",
     "name": "Gingiris",
-    "url": "https://gingiris.tools"
+    "url": "https://tools.gingiris.com"
   },
   "datePublished": "2026-05-31",
   "dateModified": "2026-05-31",
