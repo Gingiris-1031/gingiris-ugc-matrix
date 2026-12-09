@@ -139,4 +139,4 @@ IP号（立人设、建信任）
 - 🐦 Twitter: [@WeiYipei](https://twitter.com/WeiYipei) — Daily growth tactics
 - 💬 Consulting: [@Iris_carrot on Telegram](https://t.me/Iris_carrot)
 - 🛒 Premium Bundle (all 5 playbooks + templates): [Get on Gumroad ($249)](https://gingiris.gumroad.com/l/gingiris-complete-global-launch-bundle)
-- 📚 40+ Free Playbooks: [gingiris.tools/skills](https://gingiris.tools/skills/)
+- 📚 40+ Free Playbooks: [tools.gingiris.com/skills](https://tools.gingiris.com/skills/)
